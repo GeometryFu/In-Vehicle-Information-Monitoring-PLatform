@@ -1,0 +1,13 @@
+release/dbmanager.o
+release/main.o
+release/mainwindow.o
+release/logindialog.o
+release/userwidget.o
+release/vehicleeditdialog.o
+release/vehiclewidget.o
+release/helper.o
+release/moc_mainwindow.o
+release/moc_logindialog.o
+release/moc_userwidget.o
+release/moc_vehicleeditdialog.o
+release/moc_vehiclewidget.o
